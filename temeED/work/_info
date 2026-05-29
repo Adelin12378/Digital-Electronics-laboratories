@@ -1,0 +1,126 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temeED
+vex62_1
+Z1 !s110 1779479062
+!i10b 1
+!s100 E`T<BZ_<JXWXFJn0cIH4d3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IhF8dbIgXj:KhA018WcdWo0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1779473374
+8D:/Facultate/Electronica Digitala/temeED/ex62_1.v
+FD:/Facultate/Electronica Digitala/temeED/ex62_1.v
+!i122 169
+Z4 L0 1 14
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1779479062.000000
+!s107 D:/Facultate/Electronica Digitala/temeED/ex62_1.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temeED/ex62_1.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vex62_2
+R1
+!i10b 1
+!s100 LTlh;>nzABDWWMc[6MXM41
+R2
+IReHIZYV^2Zi8l^9I?;?];0
+R3
+R0
+w1779473399
+8D:/Facultate/Electronica Digitala/temeED/ex62_2.v
+FD:/Facultate/Electronica Digitala/temeED/ex62_2.v
+!i122 170
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temeED/ex62_2.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temeED/ex62_2.v|
+!i113 1
+R7
+R8
+vex62_3
+R1
+!i10b 1
+!s100 lKeVGa8??oa_D<`PV`=Bb1
+R2
+IE5ABP_>=>3@Ana7SgSI480
+R3
+R0
+w1779474002
+8D:/Facultate/Electronica Digitala/temeED/ex62_3.v
+FD:/Facultate/Electronica Digitala/temeED/ex62_3.v
+!i122 171
+L0 1 15
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temeED/ex62_3.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temeED/ex62_3.v|
+!i113 1
+R7
+R8
+vex63_1
+R1
+!i10b 1
+!s100 JAY]@PA21M0R>0e8OKUQY2
+R2
+IfAYE`Ad`o>F3PMO>GEaEU0
+R3
+R0
+w1779479019
+8D:/Facultate/Electronica Digitala/temeED/ex63_1.v
+FD:/Facultate/Electronica Digitala/temeED/ex63_1.v
+!i122 172
+L0 1 53
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temeED/ex63_1.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temeED/ex63_1.v|
+!i113 1
+R7
+R8
+vex63_1_tb
+!s110 1779479063
+!i10b 1
+!s100 68D5J9YRJMfRGH4?O8b=d2
+R2
+IJGZTGXzYR[PCjj7<o:1^;2
+R3
+R0
+w1779476538
+8D:/Facultate/Electronica Digitala/temeED/ex63_1_tb.v
+FD:/Facultate/Electronica Digitala/temeED/ex63_1_tb.v
+!i122 173
+L0 3 30
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temeED/ex63_1_tb.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temeED/ex63_1_tb.v|
+!i113 1
+R7
+R8

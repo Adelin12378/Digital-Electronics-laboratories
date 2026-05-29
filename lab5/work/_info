@@ -1,0 +1,56 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/lab5
+vmux2_1
+Z1 !s110 1773834226
+!i10b 1
+!s100 hSk2j5Kd4K[8IO1EHg0O@1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IWdaY?lKQ;k^1BbgY[]TZ62
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1773834215
+Z5 8D:/Facultate/Electronica Digitala/lab5/mux.v
+Z6 FD:/Facultate/Electronica Digitala/lab5/mux.v
+!i122 1
+L0 1 10
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1773834226.000000
+!s107 D:/Facultate/Electronica Digitala/lab5/mux.v|
+Z9 !s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab5/mux.v|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vmux4_1
+R1
+!i10b 1
+!s100 L<XgP^=IQWYj2MW9ZLfXF0
+R2
+Ig@M[[D;a`ZM81VIR1e2=?2
+R3
+R0
+R4
+R5
+R6
+!i122 1
+L0 12 20
+R7
+r1
+!s85 0
+31
+R8
+Z12 !s107 D:/Facultate/Electronica Digitala/lab5/mux.v|
+R9
+!i113 1
+R10
+R11

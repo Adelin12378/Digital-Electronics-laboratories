@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/Facultate/Electronica Digitala/temalab7iar
+vdff
+Z0 !s110 1777884636
+!i10b 1
+!s100 Bi=GkWFSa6<?E2g5=WheC2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I:oQ1EVZ4klRlJ02M^][Pg0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dD:/Facultate/Electronica Digitala/temaLab7iar
+w1777396034
+8D:/Facultate/Electronica Digitala/temaLab7iar/dff.v
+FD:/Facultate/Electronica Digitala/temaLab7iar/dff.v
+!i122 63
+Z4 L0 9 27
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1777884636.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab7iar/dff.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab7iar/dff.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vdffex2
+R0
+!i10b 1
+!s100 c95GO2J=a<=SUi>WnP]gP0
+R1
+Ic6dI2XzS[U3L^n5k<K7=S0
+R2
+R3
+w1777303779
+8D:/Facultate/Electronica Digitala/temaLab7iar/dffex2.v
+FD:/Facultate/Electronica Digitala/temaLab7iar/dffex2.v
+!i122 64
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temaLab7iar/dffex2.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab7iar/dffex2.v|
+!i113 1
+R7
+R8
+vtb
+R0
+!i10b 1
+!s100 BoiEF8QYGDh9DjhGUgcBK1
+R1
+IC065ONA3:BUG^YKLaKI3l2
+R2
+R3
+w1776700877
+8D:/Facultate/Electronica Digitala/temaLab7iar/tb1.v
+FD:/Facultate/Electronica Digitala/temaLab7iar/tb1.v
+!i122 65
+Z9 L0 11 40
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temaLab7iar/tb1.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab7iar/tb1.v|
+!i113 1
+R7
+R8
+vtb2
+!s110 1777884637
+!i10b 1
+!s100 0?;A3=]ZY<;>M_IE7>RI52
+R1
+I:e6@BkKzgR=Ii:kN6L[cz3
+R2
+R3
+w1777304580
+8D:/Facultate/Electronica Digitala/temaLab7iar/tb2.v
+FD:/Facultate/Electronica Digitala/temaLab7iar/tb2.v
+!i122 66
+R9
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temaLab7iar/tb2.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab7iar/tb2.v|
+!i113 1
+R7
+R8

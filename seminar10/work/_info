@@ -1,0 +1,105 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/seminar10
+vautomatFinit
+Z1 !s110 1777552726
+!i10b 1
+!s100 7kNmeJiX2PPdgN[9T8SzO3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IMDh1ALIAeT4Z=Lm5:J42F2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1777552547
+8D:/Facultate/Electronica Digitala/seminar10/automatFinit.v
+FD:/Facultate/Electronica Digitala/seminar10/automatFinit.v
+!i122 70
+L0 1 27
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1777552725.000000
+!s107 D:/Facultate/Electronica Digitala/seminar10/automatFinit.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/seminar10/automatFinit.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+nautomat@finit
+vck_rst_tb
+R1
+!i10b 1
+!s100 CI_QUTn_Am8zanOKbOmX31
+R2
+I9nCIIE=D_349L[fe@aXz71
+R3
+R0
+w1777549112
+8D:/Facultate/Electronica Digitala/seminar10/ck_rst_tb.v
+FD:/Facultate/Electronica Digitala/seminar10/ck_rst_tb.v
+!i122 71
+L0 1 23
+R4
+r1
+!s85 0
+31
+Z7 !s108 1777552726.000000
+!s107 D:/Facultate/Electronica Digitala/seminar10/ck_rst_tb.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/seminar10/ck_rst_tb.v|
+!i113 1
+R5
+R6
+vdut_test
+R1
+!i10b 1
+!s100 =K2J8kWXPHGP2bHM=UVNa1
+R2
+I?]?5LiRFmHc@[]2>UGEhd2
+R3
+R0
+w1777552711
+8D:/Facultate/Electronica Digitala/seminar10/dut_test.v
+FD:/Facultate/Electronica Digitala/seminar10/dut_test.v
+!i122 72
+L0 1 28
+R4
+r1
+!s85 0
+31
+R7
+!s107 D:/Facultate/Electronica Digitala/seminar10/dut_test.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/seminar10/dut_test.v|
+!i113 1
+R5
+R6
+vtestBench
+R1
+!i10b 1
+!s100 <9V7GYk<M=GgmfV<=QH2e1
+R2
+IVod2cX]1zg?h__KbH<g=C1
+R3
+R0
+w1777550179
+8D:/Facultate/Electronica Digitala/seminar10/testBench.v
+FD:/Facultate/Electronica Digitala/seminar10/testBench.v
+!i122 73
+L0 1 20
+R4
+r1
+!s85 0
+31
+R7
+!s107 D:/Facultate/Electronica Digitala/seminar10/testBench.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/seminar10/testBench.v|
+!i113 1
+R5
+R6
+ntest@bench

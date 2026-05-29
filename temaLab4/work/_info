@@ -1,0 +1,105 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temaLab4
+vbcd_7seg
+Z1 !s110 1773775408
+!i10b 1
+!s100 oOI@`@=2VGiBKQ=2;VBYT1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I8zia;C8]Zo=fmFamNRnPE2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1773774609
+8D:/Facultate/Electronica Digitala/temaLab4/bcd7seg.v
+FD:/Facultate/Electronica Digitala/temaLab4/bcd7seg.v
+!i122 32
+Z4 L0 1 22
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1773775408.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab4/bcd7seg.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab4/bcd7seg.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vbcd_to_7seg
+!s110 1773772209
+!i10b 1
+!s100 XN`RLmda]4C;9DYdo]_I>3
+R2
+I0_gXP0DdZ==Mc?SGJLP5U1
+R3
+R0
+w1773772120
+Z9 8D:/Facultate/Electronica Digitala/temaLab4/tb.v
+Z10 FD:/Facultate/Electronica Digitala/temaLab4/tb.v
+!i122 18
+R4
+R5
+r1
+!s85 0
+31
+!s108 1773772209.000000
+Z11 !s107 D:/Facultate/Electronica Digitala/temaLab4/tb.v|
+Z12 !s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab4/tb.v|
+!i113 1
+R7
+R8
+vtestBench
+!s110 1773771913
+!i10b 1
+!s100 Ee_GUDOSDc[GS8^G4kI2L3
+R2
+IEnUdA>B;eL5VdhZ=[1Y5L0
+R3
+R0
+w1773771895
+R9
+R10
+!i122 15
+L0 2 22
+R5
+r1
+!s85 0
+31
+!s108 1773771913.000000
+R11
+R12
+!i113 1
+R7
+R8
+ntest@bench
+vtestBench_bcd_7seg
+R1
+!i10b 1
+!s100 7H_m76XQ2Q>>iLOBN3;MI1
+R2
+IzC4JXfcEIn<DGWOCi7cg@1
+R3
+R0
+w1773775391
+8D:/Facultate/Electronica Digitala/temaLab4/testBench.v
+FD:/Facultate/Electronica Digitala/temaLab4/testBench.v
+!i122 33
+L0 3 29
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/temaLab4/testBench.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab4/testBench.v|
+!i113 1
+R7
+R8
+ntest@bench_bcd_7seg

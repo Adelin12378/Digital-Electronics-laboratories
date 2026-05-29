@@ -1,0 +1,58 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temaLab5
+vcomparator_8bit
+Z1 !s110 1774393817
+!i10b 1
+!s100 W3>RjokRz`>OR1`l6h<XT2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IUQ]d>hfn0iI5UKIhOGSM[1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1774390508
+8D:/Facultate/Electronica Digitala/temaLab5/comparator.v
+FD:/Facultate/Electronica Digitala/temaLab5/comparator.v
+!i122 37
+L0 1 40
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1774393817.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab5/comparator.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab5/comparator.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtestBench
+R1
+!i10b 1
+!s100 Wn4A>BeRM5VN53Aj?IB_:3
+R2
+I^=0eUI2l4EX=Gnj`in?4I3
+R3
+R0
+w1774391219
+8D:/Facultate/Electronica Digitala/temaLab5/testBanch.v
+FD:/Facultate/Electronica Digitala/temaLab5/testBanch.v
+!i122 38
+L0 2 36
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab5/testBanch.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab5/testBanch.v|
+!i113 1
+R6
+R7
+ntest@bench

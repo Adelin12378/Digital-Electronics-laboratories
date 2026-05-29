@@ -1,0 +1,172 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temaLab6
+vfull_adder
+Z1 !s110 1775416256
+!i10b 1
+!s100 1Y3o?0`Y[QX;VOlHbn6Bz2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IACSMKYdMe4n?XVl?Q?`9I3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1775415888
+Z5 8D:/Facultate/Electronica Digitala/temaLab6/full_adder.v
+Z6 FD:/Facultate/Electronica Digitala/temaLab6/full_adder.v
+!i122 12
+L0 2 7
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1775416256.000000
+Z9 !s107 D:/Facultate/Electronica Digitala/temaLab6/full_adder.v|
+Z10 !s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/full_adder.v|
+!i113 1
+Z11 o-work work
+Z12 tCvgOpt 0
+vmult_by_5
+R1
+!i10b 1
+!s100 RCOK4HOZjI^_4c4YJR;?<0
+R2
+IR<^<E:E>Kz2?UThl^>`De0
+R3
+R0
+w1775416167
+8D:/Facultate/Electronica Digitala/temaLab6/mult_by_5.v
+FD:/Facultate/Electronica Digitala/temaLab6/mult_by_5.v
+!i122 13
+Z13 L0 1 7
+R7
+r1
+!s85 0
+31
+R8
+!s107 D:/Facultate/Electronica Digitala/temaLab6/mult_by_5.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/mult_by_5.v|
+!i113 1
+R11
+R12
+vmult_by_9
+R1
+!i10b 1
+!s100 9aOgbHY6zG1U1dY?[QOQ91
+R2
+Ib>^>=MO`?llYDPlZ?P@m[0
+R3
+R0
+w1775416178
+8D:/Facultate/Electronica Digitala/temaLab6/mult_by_9.v
+FD:/Facultate/Electronica Digitala/temaLab6/mult_by_9.v
+!i122 14
+R13
+R7
+r1
+!s85 0
+31
+R8
+!s107 D:/Facultate/Electronica Digitala/temaLab6/mult_by_9.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/mult_by_9.v|
+!i113 1
+R11
+R12
+vmult_by_9_signed
+R1
+!i10b 1
+!s100 UAmk6>gd41WWHJ27X4;SK2
+R2
+IZzQQaGOQ9WT>bBmL_IzV@0
+R3
+R0
+w1775416195
+8D:/Facultate/Electronica Digitala/temaLab6/mult_by_9_signed.v
+FD:/Facultate/Electronica Digitala/temaLab6/mult_by_9_signed.v
+!i122 15
+L0 1 13
+R7
+r1
+!s85 0
+31
+R8
+!s107 D:/Facultate/Electronica Digitala/temaLab6/mult_by_9_signed.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/mult_by_9_signed.v|
+!i113 1
+R11
+R12
+vpop_count_5
+R1
+!i10b 1
+!s100 lA;iV1b;:b5e<@:Ybh>Y50
+R2
+IBYM^Fa1lJMW`O?_RD85411
+R3
+R0
+R4
+R5
+R6
+!i122 12
+L0 10 18
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+vsign_extender
+R1
+!i10b 1
+!s100 Lg`0>DC1f[P7mEB9Ue4m=3
+R2
+I^n4]21Ii0M4b8:9[W44790
+R3
+R0
+w1775416217
+8D:/Facultate/Electronica Digitala/temaLab6/sign_extender.v
+FD:/Facultate/Electronica Digitala/temaLab6/sign_extender.v
+!i122 16
+L0 1 10
+R7
+r1
+!s85 0
+31
+R8
+!s107 D:/Facultate/Electronica Digitala/temaLab6/sign_extender.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/sign_extender.v|
+!i113 1
+R11
+R12
+vtb_generic
+!s110 1775416257
+!i10b 1
+!s100 ?ZjaQU?B8;gXlFHkP6ni40
+R2
+Il30G=bD02dfS5ABaY1lUN0
+R3
+R0
+w1775415896
+8D:/Facultate/Electronica Digitala/temaLab6/tb_generic.v
+FD:/Facultate/Electronica Digitala/temaLab6/tb_generic.v
+!i122 17
+L0 1 19
+R7
+r1
+!s85 0
+31
+!s108 1775416257.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab6/tb_generic.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab6/tb_generic.v|
+!i113 1
+R11
+R12

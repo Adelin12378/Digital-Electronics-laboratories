@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/lab12nou
+vchecker_rq_ack
+Z1 !s110 1779901580
+!i10b 1
+!s100 DnG@fWaDk>P13hNgV`CZ_2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IN78cZQ9B[ALB7ilERTPU;3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1769161334
+8D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/checker_rq_ack.v
+FD:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/checker_rq_ack.v
+!i122 6
+L0 11 80
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1779901580.000000
+!s107 D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/checker_rq_ack.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/checker_rq_ack.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vck_rst_tb
+R1
+!i10b 1
+!s100 4S[E0A@eb@h5dHf>EGMzF1
+R2
+IVKcgDW>S>1`fgKAjj7aOj0
+R3
+R0
+R4
+8D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/ck_rst_tb.v
+FD:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/ck_rst_tb.v
+!i122 7
+L0 11 24
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/ck_rst_tb.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/ck_rst_tb.v|
+!i113 1
+R7
+R8
+vseq_mul
+!s110 1779901510
+!i10b 1
+!s100 8BCG18;lLiN1C0abHT4M62
+R2
+IEJJJXkkdF76=zS>CL=Sai0
+R3
+R0
+w1778675487
+8D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/hdl/seq_mul.v
+FD:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/hdl/seq_mul.v
+!i122 2
+L0 11 66
+R5
+r1
+!s85 0
+31
+!s108 1779901510.000000
+!s107 D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/hdl/seq_mul.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/hdl/seq_mul.v|
+!i113 1
+R7
+R8
+vseq_mul_test
+R1
+!i10b 1
+!s100 ^JJEzdAX_1==`ZekVnOCa2
+R2
+IXKEaz04JLOmU07^[6YR>d2
+R3
+R0
+R4
+8D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/seq_mul_test.v
+FD:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/seq_mul_test.v
+!i122 8
+L0 13 130
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/seq_mul_test.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab12nou/Fisiere lucrarea 12-20260513/debug/hdl/seq_mul_test.v|
+!i113 1
+R7
+R8

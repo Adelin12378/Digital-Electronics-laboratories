@@ -1,0 +1,58 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temaLab11
+vfib
+Z1 !s110 1779035109
+!i10b 1
+!s100 C<Lf6CKBZ3T:W:M@iQDe63
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I=3Zoba_Y9N^QS`Xgi7VDE3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1779035060
+8D:/Facultate/Electronica Digitala/temaLab11/fib.v
+FD:/Facultate/Electronica Digitala/temaLab11/fib.v
+!i122 26
+L0 1 35
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1779035109.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab11/fib.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab11/fib.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtbFib
+R1
+!i10b 1
+!s100 fa`Kg_HOQC=8SF00IBEWS0
+R2
+Ih[CdQXGc<XAEngHKPm>H60
+R3
+R0
+w1779034901
+8D:/Facultate/Electronica Digitala/temaLab11/tbFib.v
+FD:/Facultate/Electronica Digitala/temaLab11/tbFib.v
+!i122 27
+L0 2 39
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab11/tbFib.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab11/tbFib.v|
+!i113 1
+R6
+R7
+ntb@fib

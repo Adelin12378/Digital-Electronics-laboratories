@@ -1,0 +1,14 @@
+{
+  "signal": [
+    {"name": "clk",  "wave": "P....................",},
+    {"name": "req",  "wave": "01..0..10.1....0..10."},
+    {"name": "rdy",  "wave": "0..101.......0101010."},
+    {"name": "data", "wave": "x9..x..=x.====.x..=x.", data: 'D0 D1 D2 D3 D4',}
+            ],
+  "head": {
+    "text": "Semnal harcana",
+    "tick": 1,
+    "every": 1,
+  },
+    config: {hscale: 2}
+}

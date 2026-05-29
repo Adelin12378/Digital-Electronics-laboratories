@@ -1,0 +1,222 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/temaLab10
+vcounter
+Z1 !s110 1779533460
+!i10b 1
+!s100 UQ0?7Uf`AR^mPGcfRSd8E0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IlVa?CzDi]`eoW<BA54MiH0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1778596768
+8D:/Facultate/Electronica Digitala/temaLab10/counter.v
+FD:/Facultate/Electronica Digitala/temaLab10/counter.v
+!i122 494
+L0 10 39
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1779533460.000000
+!s107 D:/Facultate/Electronica Digitala/temaLab10/counter.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/counter.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vlfsr_4
+R1
+!i10b 1
+!s100 EFF1DWl_A]C<VUW2:;md_0
+R2
+ITzh[G<KUZh_dUd2NPz23S3
+R3
+R0
+w1779021088
+8D:/Facultate/Electronica Digitala/temaLab10/lfsr_4.v
+FD:/Facultate/Electronica Digitala/temaLab10/lfsr_4.v
+!i122 495
+L0 10 15
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/lfsr_4.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/lfsr_4.v|
+!i113 1
+R6
+R7
+vlfsr_param
+R1
+!i10b 1
+!s100 5jHSSM6`bJ6h?WZHzeShU0
+R2
+IoN>9Q^m[QhBo^TK]NfmK71
+R3
+R0
+w1779025617
+8D:/Facultate/Electronica Digitala/temaLab10/lfsr_param.v
+FD:/Facultate/Electronica Digitala/temaLab10/lfsr_param.v
+!i122 496
+L0 10 25
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/lfsr_param.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/lfsr_param.v|
+!i113 1
+R6
+R7
+vreg_val
+R1
+!i10b 1
+!s100 `@AQTYZFSULfAWM93UUIW3
+R2
+I>GHg=S3:eoDmIaB:?Fak^1
+R3
+R0
+w1778593643
+8D:/Facultate/Electronica Digitala/temaLab10/reg_val.v
+FD:/Facultate/Electronica Digitala/temaLab10/reg_val.v
+!i122 497
+L0 10 17
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/reg_val.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/reg_val.v|
+!i113 1
+R6
+R7
+vtb
+R1
+!i10b 1
+!s100 gDCD9BHCFA?]5hKoh`aPn3
+R2
+I0mM6gU9`4F0HA_iEoffzJ2
+R3
+R0
+w1778599722
+8D:/Facultate/Electronica Digitala/temaLab10/tb.v
+FD:/Facultate/Electronica Digitala/temaLab10/tb.v
+!i122 498
+L0 2 86
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/tb.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/tb.v|
+!i113 1
+R6
+R7
+vtbCounter
+R1
+!i10b 1
+!s100 L3`BFoWW1b_HM:hEa]aLd3
+R2
+I?0;0bhe;:TE_Jb?BP_Q?[0
+R3
+R0
+w1779276399
+8D:/Facultate/Electronica Digitala/temaLab10/tbCounter.v
+FD:/Facultate/Electronica Digitala/temaLab10/tbCounter.v
+!i122 499
+L0 11 118
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/tbCounter.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/tbCounter.v|
+!i113 1
+R6
+R7
+ntb@counter
+vtbLFSR
+R1
+!i10b 1
+!s100 =:7[F]cJEgUXeB8j;Qj0J1
+R2
+IAE@o]RNCabIj;TaDNSK[a2
+R3
+R0
+w1779023362
+8D:/Facultate/Electronica Digitala/temaLab10/tbLFSR.v
+FD:/Facultate/Electronica Digitala/temaLab10/tbLFSR.v
+!i122 500
+L0 11 33
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/tbLFSR.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/tbLFSR.v|
+!i113 1
+R6
+R7
+ntb@l@f@s@r
+vtbLFSRP
+R1
+!i10b 1
+!s100 lQZA>WM;XYUBDQd1Cg0kn3
+R2
+Im<`RVlK>^Y=_RgK54zl6J0
+R3
+R0
+w1779024567
+8D:/Facultate/Electronica Digitala/temaLab10/tbLFSTP.v
+FD:/Facultate/Electronica Digitala/temaLab10/tbLFSTP.v
+!i122 501
+L0 11 75
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/tbLFSTP.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/tbLFSTP.v|
+!i113 1
+R6
+R7
+ntb@l@f@s@r@p
+vtbReg
+!s110 1779533461
+!i10b 1
+!s100 mBgk=7lVoH9[^E3HChAA]0
+R2
+I7XFhFQI7kM;<bRZ<3KDl71
+R3
+R0
+w1778603252
+8D:/Facultate/Electronica Digitala/temaLab10/tbReg.v
+FD:/Facultate/Electronica Digitala/temaLab10/tbReg.v
+!i122 502
+L0 11 50
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Facultate/Electronica Digitala/temaLab10/tbReg.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/temaLab10/tbReg.v|
+!i113 1
+R6
+R7
+ntb@reg

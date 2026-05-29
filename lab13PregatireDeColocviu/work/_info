@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Facultate/Electronica Digitala/lab13PregatireDeColocviu
+vcolocviu
+!s110 1779276675
+!i10b 1
+!s100 9^E:]A^`A6>D]lS1C4oDF2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IadU:NKG>AGkInVG:AH`T]1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1779271282
+8D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/colocviu.v
+FD:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/colocviu.v
+!i122 112
+L0 1 36
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1779276675.000000
+!s107 D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/colocviu.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/colocviu.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vtb
+!s110 1779276676
+!i10b 1
+!s100 N>kABTng3L3kV_lKlbU[V1
+R1
+IIWKQ@4DV3OWedl_HZHRUD0
+R2
+R0
+w1779276660
+8D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/tb.v
+FD:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/tb.v
+!i122 116
+L0 2 60
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/tb.v|
+!s90 -reportprogress|300|-work|work|D:/Facultate/Electronica Digitala/lab13PregatireDeColocviu/tb.v|
+!i113 1
+R5
+R6

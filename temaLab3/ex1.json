@@ -1,0 +1,18 @@
+{
+  "signal": [
+    {"name": "clk","wave": "P......."},
+    {"name": "A",  "wave": "0...1..."},
+    {"name": "B",  "wave": "0.1.0.1."},
+    {"name": "C",  "wave": "01010101"},
+    {"name": "~B", "wave": "1.0.1.0."},
+    {"name": "~C", "wave": "10101010"},
+    {"name": "D",  "wave": "1.0.1..."},
+    {"name": "E",  "wave": "10..1010"}
+            ],
+  "head": {
+    "text": "EX1",
+    "tick": 0,
+    "every": 1,
+  },
+    config: {hscale: 2}
+}
